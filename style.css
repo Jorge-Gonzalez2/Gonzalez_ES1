@@ -1,0 +1,29 @@
+body{
+    background-color: rgb(255, 169, 169);
+}
+
+table {
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    border: 4px solid black;
+    background-color: rgb(255, 255, 255);
+}
+th{
+    border: 1px solid black;
+    padding: 10px;
+}
+
+td{
+    border: 1px solid black;
+    padding: 10px;
+}
+.equipos {
+    font-weight: bold;
+}
+.imagen {
+    width: 50px;
+    font-style: Arial, sans-serif;
+}
